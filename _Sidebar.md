@@ -1,2 +1,2 @@
-- GitHub setup
-- Conda environment set up
+
+Conda environment set up
