@@ -39,6 +39,7 @@ sandbox/
 The `final_version/README.md` should include a list of teammates, a list and brief description of all files in the code/ and documentation/ subfolders.
 
 ## 3. Add Collaborators to Your Fork
+
 To allow your teammates to collaborate on your fork:
 * Go to your fork on GitHub
 * Click on the Settings tab
@@ -48,9 +49,11 @@ To allow your teammates to collaborate on your fork:
 Once accepted, they will have write access to your fork and can push to the dev_<teamname> branch.
 
 ## 4. Use GitHub Projects (Optional but Recommended)
+
 To manage tasks and track progress:
 * In your fork, go to the Projects tab
 * Create a new Project (e.g., "Team <TeamName> Tasks")
 * Add columns like "To Do", "In Progress", and "Done"
 * Add cards for tasks, bugs, or milestones
-✅ Using GitHub Projects can help your team stay organized and divide work efficiently.
+
+✅ Using [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-project-templates-in-your-organization) can help your team stay organized and divide work efficiently.
