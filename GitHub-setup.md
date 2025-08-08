@@ -11,7 +11,7 @@ If you don’t have a GitHub account yet, follow these steps:
 
 👉 Once your account is created, please send your GitHub username to the instructor so you can be added to the course repository.
 
-## 2. Clone the Course Repository
+## 2. Fork the Course Repository
 
 Once you've been granted access, you can clone the repository to your local machine.
 
