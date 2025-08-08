@@ -9,10 +9,8 @@ If you don’t have a GitHub account yet, follow these steps:
 * Enter your email address and create a password
 * Follow the prompts to verify your email and set up your account
 
-👉 Once your account is created, please send your GitHub username to the instructor so you can be added to the course repository.
-
 ## 2. Fork the Course Repository
 
-Once you've been granted access, you can clone the repository to your local machine.
 
-    git clone https://github.com/nmik/P-A_ML_Fall2025.git
+
+
