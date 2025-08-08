@@ -1,4 +1,5 @@
-# Welcome to the Machine Learning for Data Analysis (Fall 2025 Course) wiki!
+# Welcome 
+### to the Machine Learning for Data Analysis (Fall 2025 Course) wiki!
 
 Navigate the side bar for quick links to useful course material and instructions ➡️
 
