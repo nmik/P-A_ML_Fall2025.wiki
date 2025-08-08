@@ -52,7 +52,9 @@ Once accepted, they will have write access to your fork and can push to the dev_
 
 To manage tasks and track progress:
 * In your fork, go to the Projects tab
-* Create a new Project (e.g., "Team <TeamName> Tasks")
+* Create a new Project:
+   * Select the "Team Planning" template 
+   * Give a name to the project (e.g., "Team <TeamName> Tasks")
 * Add columns like "To Do", "In Progress", and "Done"
 * Add cards for tasks, bugs, or milestones
 
