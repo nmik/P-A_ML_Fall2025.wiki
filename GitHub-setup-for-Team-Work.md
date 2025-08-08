@@ -10,16 +10,25 @@ Each team should pick one person to act as the lead, who will:
 The team lead should:
 * Fork the main repository (again)
 * Clone it locally:
-    git clone https://github.com/<lead-username>/P-A_ML_Fall2025.git
-    cd P-A_ML_Fall2025
+
+    `git clone https://github.com/<lead-username>/P-A_ML_Fall2025.git`
+
+    `cd P-A_ML_Fall2025`
+
 * Create a new team development branch:
-    git checkout -b dev_<teamname>
+
+    `git checkout -b dev_<teamname>`
+
 * Set up the following folder structure at the root of the repo:
-    final_version/
-      ├── code/
-      ├── documentation/
-      └── README.md
-    sandbox/
+
+```text
+final_version/
+  ├── code/
+  ├── documentation/
+  └── README.md
+sandbox/
+```
+
 
 >[!Tip] 
 > The `sandbox/` folder is for work-in-progress. Move files to `final_version/` only when they’re reviewed and ready for a pull request.
