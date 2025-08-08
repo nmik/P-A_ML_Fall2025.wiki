@@ -1,4 +1,4 @@
-# 🧭 Getting Started
+# 🧭 Getting Started to Follow the Course
 
 ## 💡1. Create a GitHub Account
 
