@@ -11,7 +11,7 @@ If you don’t have a GitHub account yet, follow these steps:
 
 ## 🔁 2. Fork the Repository
 
-* Visit the course repository: https://github.com/nmik/P-A_ML_Fall2025
+* Visit the course repository: [https://github.com/nmik/P-A_ML_Fall2025](This ruleset does not target any resources and will not be applied.)
 * Click the Fork button (top-right corner)
 * This will create your own copy of the repository under your account
 
