@@ -1,4 +1,4 @@
-# Getting Started to Work in Team
+# Getting Started to Work in Teams
 
 ## 1. Choose a Team Lead
 Each team should pick one person to act as the lead, who will:
