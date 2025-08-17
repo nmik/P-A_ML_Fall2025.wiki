@@ -1,5 +1,9 @@
 > [!NOTE] 
-> This is the first year this course has been thought. Ironically, not having any previous knowledge (lack of training data available) it is hard to predict the level of details for each topic that will be covered in this course, and it is impossible to measure the accuracy if such predictions. Consider this as fluid Syllabus.
+> This is the inaugural run of this Machine Learning course. With zero historical data (i.e., no prior offerings), predicting the optimal level of detail for each topic is, ironically, an ill-posed ML task. There’s no training set, no validation split, and certainly no ground truth to benchmark against.
+> So consider this syllabus a fluid model — one that will adapt, update, and re-train as we go.
+>
+> 💪 Despite all this, stick with me and in just 4 months you'll learn to navigate the depths of deep learning — and maybe even unbox that mysterious black box everyone keeps warning you about.
+
 
 ## 1. Introduction
 - Overview of machine learning and its applications. Types of learning: supervised, unsupervised, reinforcement.
