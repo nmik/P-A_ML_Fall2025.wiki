@@ -1,3 +1,4 @@
+- [Investigating the Duality of Interpretability and Explainability in Machine Learning](https://arxiv.org/pdf/2503.21356) (Garouani et al 2025)
 - [A logical calculus of the ideas immanent in nervous activity](https://link.springer.com/article/10.1007/BF02478259) (McCulloch and Pitts, 1943)
 - [Principles of Risk Minimization for Learning Theory](https://proceedings.nips.cc/paper_files/paper/1991/file/ff4d5fbbafdf976cfdc032e3bde78de5-Paper.pdf) (V. Vapnik, 1992)
 - [Rectified Linear Units Improve Restricted Boltzmann Machines](https://www.cs.toronto.edu/~fritz/absps/reluICML.pdf) (Nair and Hinton, 2010)
