@@ -9,11 +9,12 @@ This guide shows two great ways to use Jupyter: in your browser (JupyterLab/Note
 
 
 ## Using Jupyter in the browser
+* Open your terminal
+* Navigate to the folder where you have a Jupyter Notebook or where you want to create a new one
+* Activate the Conda environment you need (for this course it should be `conda activate d2l`)
+* run the following command `jupyter notebook <name_of_the_notebook.ipynb>`
 
-- Open your terminal
-- Navigate to the folder where you have a Jupyter Notebook or where you want to create a new one
-- Activate the Conda environment you need (for this course it should be `conda activate d2l`)
-- run the following command `jupyter notebook <name_of_the_notebook.ipynb>`
+Alternatively you can use Jupyter Notebooks in code editors like Visual Studio Code.
 
 ### Core workflow
 - **Shift+Enter**: run cell; **A/B**: insert cell above/below; **M/Y**: markdown/code.
