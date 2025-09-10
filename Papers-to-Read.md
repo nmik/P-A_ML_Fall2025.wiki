@@ -3,5 +3,6 @@
 - [Large-Scale Machine Learning with Stochastic Gradient Descent](https://leon.bottou.org/publications/pdf/compstat-2010.pdf)(Bottou 2010)
 - [Rectified Linear Units Improve Restricted Boltzmann Machines](https://www.cs.toronto.edu/~fritz/absps/reluICML.pdf) (Nair and Hinton, 2010)
 - [A Unified Energy-Based Framework for Unsupervised Learning](http://proceedings.mlr.press/v2/ranzato07a/ranzato07a.pdf) (Ranzato et al. 2007)
+- [Efficient Mini-batch Training for Stochastic Optimization](https://www.cs.cmu.edu/~muli/file/minibatch_sgd.pdf) (Li et al 2014)
 - [Investigating the Duality of Interpretability and Explainability in Machine Learning](https://arxiv.org/pdf/2503.21356) (Garouani et al 2025)
 
