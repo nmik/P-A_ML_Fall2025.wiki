@@ -1,5 +1,6 @@
 - [A logical calculus of the ideas immanent in nervous activity](https://link.springer.com/article/10.1007/BF02478259) (McCulloch and Pitts, 1943)
 - [Principles of Risk Minimization for Learning Theory](https://proceedings.nips.cc/paper_files/paper/1991/file/ff4d5fbbafdf976cfdc032e3bde78de5-Paper.pdf) (V. Vapnik, 1992)
+- [Backpropagation applied to handwritten zip code recognition](https://galileo-unbound.blog/wp-content/uploads/2025/02/lecun.neco_.1989.1.4.541.pdf) (LeCun et al 1989)
 - [GradientBased Learning Applied to Do cument Recognition](http://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf) (LeCun et al  1998)
 - [A Unified Energy-Based Framework for Unsupervised Learning](http://proceedings.mlr.press/v2/ranzato07a/ranzato07a.pdf) (Ranzato et al. 2007)
 - [Large-Scale Machine Learning with Stochastic Gradient Descent](https://leon.bottou.org/publications/pdf/compstat-2010.pdf)(Bottou 2010)
