@@ -7,6 +7,8 @@
 - [Rectified Linear Units Improve Restricted Boltzmann Machines](https://www.cs.toronto.edu/~fritz/absps/reluICML.pdf) (Nair and Hinton, 2010)
 
 - [Efficient Mini-batch Training for Stochastic Optimization](https://www.cs.cmu.edu/~muli/file/minibatch_sgd.pdf) (Li et al 2014)
+- [Deep Double Descent: Where Bigger Models and More Data Hurt](https://arxiv.org/pdf/1912.02292)
+ (Nakkiran et al, 2019)
 - [Investigating the Duality of Interpretability and Explainability in Machine Learning](https://arxiv.org/pdf/2503.21356) (Garouani et al 2025)
 
 - [Albumentations: fast and flexible image augmentations](https://arxiv.org/pdf/1809.06839) (Buslaev et al., 2018)
