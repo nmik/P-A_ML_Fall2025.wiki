@@ -11,6 +11,7 @@
 - [Deep Double Descent: Where Bigger Models and More Data Hurt](https://arxiv.org/pdf/1912.02292)
  (Nakkiran et al, 2019)
 - [Investigating the Duality of Interpretability and Explainability in Machine Learning](https://arxiv.org/pdf/2503.21356) (Garouani et al 2025)
+- [Mind the Pad – CNNs can develop blind spots](https://arxiv.org/pdf/2010.02178) (Alsallakh et al., 2020)
 - [Albumentations: fast and flexible image augmentations](https://arxiv.org/pdf/1809.06839) (Buslaev et al., 2018)
 
 
