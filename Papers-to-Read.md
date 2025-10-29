@@ -1,5 +1,5 @@
 - [A logical calculus of the ideas immanent in nervous activity](https://link.springer.com/article/10.1007/BF02478259) (McCulloch and Pitts, 1943)
-- [Relations between the statistics of natural images and the response properties of cortical cells](https://opg.optica.org/directpdfaccess/34e2783e-4d9c-4aad-a1e8bf3292a48029_2980/josaa-4-12-2379.pdf?da=1&id=2980&seq=0&mobile=no) Field 1987
+- [Relations between the statistics of natural images and the response properties of cortical cells](https://opg.optica.org/directpdfaccess/34e2783e-4d9c-4aad-a1e8bf3292a48029_2980/josaa-4-12-2379.pdf?da=1&id=2980&seq=0&mobile=no) (Field 1987)
 - [Principles of Risk Minimization for Learning Theory](https://proceedings.nips.cc/paper_files/paper/1991/file/ff4d5fbbafdf976cfdc032e3bde78de5-Paper.pdf) (V. Vapnik, 1992)
 - [Backpropagation applied to handwritten zip code recognition](https://galileo-unbound.blog/wp-content/uploads/2025/02/lecun.neco_.1989.1.4.541.pdf) (LeCun et al 1989)
 - [Training with Noise is Equivalent to Tikhonov Regularization](https://jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf) (Bishop 1995)
