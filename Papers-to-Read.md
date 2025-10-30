@@ -9,6 +9,7 @@
 - [Rectified Linear Units Improve Restricted Boltzmann Machines](https://www.cs.toronto.edu/~fritz/absps/reluICML.pdf) (Nair and Hinton, 2010)
 - [Efficient Mini-batch Training for Stochastic Optimization](https://www.cs.cmu.edu/~muli/file/minibatch_sgd.pdf) (Li et al 2014)
 - [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](https://jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf) (Srivastava et al 2014)
+- [U-Net: Convolutional Networks for Biomedical Image Segmentation](https://arxiv.org/pdf/1505.04597) (Ronneberger et al 2015)
 - [A guide to convolution arithmetic for deep learning](https://arxiv.org/pdf/1603.07285) (Dumoulin & Visin 2016)
 - [Deep Double Descent: Where Bigger Models and More Data Hurt](https://arxiv.org/pdf/1912.02292)
  (Nakkiran et al, 2019)
