@@ -16,5 +16,8 @@
 - [Investigating the Duality of Interpretability and Explainability in Machine Learning](https://arxiv.org/pdf/2503.21356) (Garouani et al 2025)
 - [Mind the Pad – CNNs can develop blind spots](https://arxiv.org/pdf/2010.02178) (Alsallakh et al., 2020)
 - [Albumentations: fast and flexible image augmentations](https://arxiv.org/pdf/1809.06839) (Buslaev et al., 2018)
+- [UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction](https://arxiv.org/pdf/1802.03426) (McInnes et al 2020)
+- [Statistical method scDEED for detecting dubious 2D single-cell embeddings and optimizing t-SNE and UMAP hyperparameters](https://www.nature.com/articles/s41467-024-45891-y) (Xia et al 2024)
+
 
 
