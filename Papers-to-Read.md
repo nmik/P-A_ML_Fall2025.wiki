@@ -15,7 +15,6 @@
 - [A guide to convolution arithmetic for deep learning](https://arxiv.org/pdf/1603.07285) (Dumoulin & Visin 2016)
 - [Deep Double Descent: Where Bigger Models and More Data Hurt](https://arxiv.org/pdf/1912.02292)
  (Nakkiran et al, 2019)
-
 - [Albumentations: fast and flexible image augmentations](https://arxiv.org/pdf/1809.06839) (Buslaev et al., 2018)
 - [Mind the Pad – CNNs can develop blind spots](https://arxiv.org/pdf/2010.02178) (Alsallakh et al., 2020)
 - [UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction](https://arxiv.org/pdf/1802.03426) (McInnes et al 2020)
