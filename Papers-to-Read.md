@@ -10,14 +10,14 @@
 - [Efficient Mini-batch Training for Stochastic Optimization](https://www.cs.cmu.edu/~muli/file/minibatch_sgd.pdf) (Li et al 2014)
 - [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](https://jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf) (Srivastava et al 2014)
 - [U-Net: Convolutional Networks for Biomedical Image Segmentation](https://arxiv.org/pdf/1505.04597) (Ronneberger et al 2015)
+- [Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift](https://arxiv.org/pdf/1502.03167) (Ioffe & Szegedy 2015)
+- [Bayesian Uncertainty Estimation for Batch Normalized Deep Networks](https://proceedings.mlr.press/v80/teye18a/teye18a.pdf) (Taye et al 2017)
 - [A guide to convolution arithmetic for deep learning](https://arxiv.org/pdf/1603.07285) (Dumoulin & Visin 2016)
 - [Deep Double Descent: Where Bigger Models and More Data Hurt](https://arxiv.org/pdf/1912.02292)
  (Nakkiran et al, 2019)
-- [Investigating the Duality of Interpretability and Explainability in Machine Learning](https://arxiv.org/pdf/2503.21356) (Garouani et al 2025)
-- [Mind the Pad – CNNs can develop blind spots](https://arxiv.org/pdf/2010.02178) (Alsallakh et al., 2020)
+
 - [Albumentations: fast and flexible image augmentations](https://arxiv.org/pdf/1809.06839) (Buslaev et al., 2018)
+- [Mind the Pad – CNNs can develop blind spots](https://arxiv.org/pdf/2010.02178) (Alsallakh et al., 2020)
 - [UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction](https://arxiv.org/pdf/1802.03426) (McInnes et al 2020)
 - [Statistical method scDEED for detecting dubious 2D single-cell embeddings and optimizing t-SNE and UMAP hyperparameters](https://www.nature.com/articles/s41467-024-45891-y) (Xia et al 2024)
-
-
-
+- [Investigating the Duality of Interpretability and Explainability in Machine Learning](https://arxiv.org/pdf/2503.21356) (Garouani et al 2025)
