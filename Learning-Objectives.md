@@ -1,4 +1,7 @@
-This course covered several machine learning and deep learning techniques used to accomplished some specific tasks. At the same time this course provided basic overarching concepts that are common to all machine learning and deep learning applications. Such concepts are the minima knowledge that someone is expected to have after following this course. In other words, you can say you successfully completed this course is you can answer these questions:
+> [!TIP]
+>This course covered several machine learning and deep learning techniques used to accomplished some specific tasks. At >the same time this course provided basic overarching concepts that are common to all machine learning and deep learning >applications. Such concepts are the minima knowledge that someone is expected to have after following this course. 
+
+In other words, you can say you successfully completed this course is you can answer these questions:
 
 **Generalization Techniques**
 List the main techniques used to improve generalization in machine learning. For each method, briefly explain how it works and why it helps reduce overfitting.
