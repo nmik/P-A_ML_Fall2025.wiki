@@ -4,3 +4,4 @@
 * [Jupiter Notebooks quick start](https://github.com/nmik/P-A_ML_Fall2025/wiki/Jupyter-Notebooks-quick-start)
 * [Papers to read](https://github.com/nmik/P-A_ML_Fall2025/wiki/Papers-to-Read)
 * [Syllabus (Moodle link)](https://moodle.lsu.edu/pluginfile.php/4379234/mod_resource/content/0/Syllabus%20-%20IntroML.pdf)
+* [Minimal Learning-Objectives](https://github.com/nmik/P-A_ML_Fall2025/wiki/Learning-Objectives)
