@@ -13,6 +13,7 @@
 - [Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift](https://arxiv.org/pdf/1502.03167) (Ioffe & Szegedy 2015)
 - [Bayesian Uncertainty Estimation for Batch Normalized Deep Networks](https://proceedings.mlr.press/v80/teye18a/teye18a.pdf) (Taye et al 2017)
 - [A guide to convolution arithmetic for deep learning](https://arxiv.org/pdf/1603.07285) (Dumoulin & Visin 2016)
+- [Adam: A Method for Stochastic Optimization](https://arxiv.org/pdf/1412.6980) (Kingma & Ba 2017)
 - [Deep Double Descent: Where Bigger Models and More Data Hurt](https://arxiv.org/pdf/1912.02292)
  (Nakkiran et al, 2019)
 - [Albumentations: fast and flexible image augmentations](https://arxiv.org/pdf/1809.06839) (Buslaev et al., 2018)
